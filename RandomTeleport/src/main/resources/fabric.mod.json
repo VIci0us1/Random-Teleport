@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "randomteleport",
+  "version": "${version}",
+  "name": "Random Teleport",
+  "description": "Adds /rtp to teleport players to a safe random location. Configurable radius, cooldown, and messages. Server-side only — no client install needed.",
+  "authors": [ "VIci0us1" ],
+  "contact": {
+    "homepage": "https://github.com/VIci0us1/RandomTeleport",
+    "sources": "https://github.com/VIci0us1/RandomTeleport",
+    "issues": "https://github.com/VIci0us1/RandomTeleport/issues"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "icon": "assets/randomteleport/icon.png",
+  "entrypoints": {
+    "main": [ "com.example.randomteleport.RandomTeleportMod" ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": ">=26.1 <26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
